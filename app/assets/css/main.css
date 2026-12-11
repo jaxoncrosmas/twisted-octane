@@ -1,0 +1,24 @@
+@import "tailwindcss";
+@import "@nuxt/ui";
+
+:root {
+  --ui-bg: #050506;
+  --ui-bg-muted: #111114;
+  --ui-bg-elevated: #18181b;
+  --ui-text: #f4f4f5;
+  --ui-text-muted: #a1a1aa;
+  --ui-border: #27272a;
+}
+
+html {
+  scroll-behavior: smooth;
+  color-scheme: dark;
+  background-color: #050506;
+  color: #f4f4f5;
+}
+
+body {
+  background-color: #050506;
+  color: #f4f4f5;
+  -webkit-font-smoothing: antialiased;
+}

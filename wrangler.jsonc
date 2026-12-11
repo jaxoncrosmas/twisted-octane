@@ -1,0 +1,8 @@
+{
+  "name": "twisted-octane",
+  "compatibility_date": "2026-12-11",
+  "assets": {
+    "directory": ".output/public",
+    "not_found_handling": "404-page"
+  }
+}
