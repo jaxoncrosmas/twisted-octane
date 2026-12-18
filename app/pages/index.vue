@@ -44,8 +44,9 @@
             <div class="mx-auto mb-6 h-px w-24 bg-gradient-to-r from-transparent via-red-700/80 to-transparent" aria-hidden="true" />
 
             <!-- Primary Heading -->
-            <h1 class="text-2xl sm:text-4xl font-black uppercase tracking-wider text-white mb-3">
-              Twisted Octane Moto Shed
+            <h1 class="text-2xl sm:text-4xl font-black uppercase tracking-wider leading-tight text-white mb-3">
+              <span class="block">Twisted Octane</span>
+              <span class="block">Moto Shed</span>
             </h1>
 
             <!-- Supporting Copy -->
